@@ -1,0 +1,8 @@
+.git-backup/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.plan
+/main.tfpan
+/terraform-state-backup.json
